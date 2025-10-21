@@ -1,0 +1,5 @@
+Construa a aplicação em um único arquivo do tipo java main Class. Isso porque o métodoprincipal,que é chamado pela maquina virtual, deve estar nesse mesmo arquivo. 4 - No seu código você deverá construir, basicamente:
+a) a classe principal
+b) classe para para dados pessoais e operações bancárias
+c) método para exibição do menu. 5 - Para a exibição do menu, será necessário utilizar uma estrutura de decisão para tratamentodasescolhas do usuário. Sugere-se utilizar a estrutura do...while e switch..case. Checklist:  Instalação do NetBeans.  Ambiente de desenvolvimento NetBeans e JDK devidamente configurado e funcionando.  Criação de um projeto do tipo Java Application, em Java with Maven.  Escrita do código em Java utilizando-se de conceitos da programação orientada a objetos. RESULTADOS
+Resultados da aula prática: Criação, configuração e implementação de projeto javaapplicationconfigurado. Aplicação de gerencia de banco com procedimentos básicos como informaçãodeusuário(nome, sobrenome e CPF), e procedimentos bancários como consulta de saldo, depósitoeretiradaeinterrupção da execução do código, contendo uma mensagem de despedida.
